@@ -105,6 +105,9 @@
                     {{ $t('label.sign_up') }}
                 </router-link>
             </div>
+            <p v-if="isMerchantLoginRoute" class="mt-4 text-center text-sm">
+                <a href="/privacy-policy" class="text-primary underline">Privacy Policy</a>
+            </p>
 
             <div v-if="demo === 'true' || demo === 'TRUE' || demo === 'True' || demo === '1' || demo === 1"
                 class="mt-6">

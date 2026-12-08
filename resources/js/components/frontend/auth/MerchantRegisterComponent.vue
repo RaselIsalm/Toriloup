@@ -70,6 +70,9 @@
                     Sign in
                 </router-link>
             </div>
+            <p class="mt-4 text-center text-sm">
+                <a href="/privacy-policy" class="text-primary underline">Privacy Policy</a>
+            </p>
         </form>
             </div>
         </div>

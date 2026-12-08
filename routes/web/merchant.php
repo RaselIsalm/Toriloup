@@ -6,6 +6,8 @@ use Illuminate\Support\Facades\Route;
 Route::domain(config('saas.merchant_host'))
     ->middleware(['installed', 'identifySurface', 'ensureMerchantHost'])
     ->group(function () {
+        Route::view('/privacy-policy', 'saas.merchant-privacy-policy')->name('merchant.web.privacy-policy');
+
         Route::get('/up', function (Request $request) {
             return response()->json([
                 'status' => true,
